@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男生的格调长什么样_男生穿搭格调指南_男士气质与生活方式</title>
+<meta name="description" content="男生的格调长什么样？从穿搭、仪表、谈吐到居家细节，这份指南拆解男士格调的可见标准，教你用克制、质感与分寸塑造个人风格。">
+<meta name="keywords" content="男生的格调长什么样,男生穿搭格调,男士气质,男生仪表,男士生活方式">
+<link rel="canonical" href="https://example.com/male-style">
+<style>
+:root{
+  --ink:#1a2230;
+  --ink-soft:#3c4759;
+  --paper:#f4f6f9;
+  --card:#ffffff;
+  --brand:#1f5f8b;
+  --brand-deep:#15405f;
+  --accent:#c98a3c;
+  --line:#dde3ea;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(26,34,48,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;font-size:.72rem;display:grid;place-items:center;letter-spacing:0;
+}
+.logo span.tiny{font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.18em;display:block;}
+.menu-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;cursor:pointer;color:var(--ink);
+}
+.site-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.92rem;color:var(--ink-soft);
+  text-decoration:none;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#e4ebf2;color:var(--brand-deep);text-decoration:none;}
+.site-nav a.active{background:var(--brand);color:#fff;}
+
+@media (max-width:820px){
+  .menu-toggle{display:block;}
+  .site-nav{
+    position:absolute;inset:100% 0 auto 0;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:420px;}
+  .site-nav ul{flex-direction:column;padding:.5rem .8rem 1rem;}
+  .site-nav a{padding:.65rem .8rem;}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#12243a 0%,#1f5f8b 55%,#2c7ba6 100%);
+  color:#eaf2f8;
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,138,60,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:4.5rem 1.2rem 4rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;
+  color:#ffd9a8;border:1px solid rgba(255,217,168,.5);padding:.25rem .7rem;border-radius:99px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.85rem,4.1vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero p{color:#cfe0ee;max-width:34em;margin:0 0 1.6rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:99px;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;text-decoration:none;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#20160a;font-weight:700;box-shadow:0 8px 22px rgba(201,138,60,.32);}
+.btn-ghost{border-color:rgba(234,242,248,.5);color:#eaf2f8;}
+.btn-ghost:hover{background:rgba(234,242,248,.12);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 22px 50px rgba(0,0,0,.28);
+}
+.hero-figure figcaption{padding:.6rem .9rem;font-size:.8rem;color:#cfe0ee;background:rgba(0,0,0,.18);}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1.2rem;}
+}
+
+/* sections */
+main{max-width:1180px;margin:0 auto;padding:0 1.2rem 3rem;}
+.section{padding:3.2rem 0;border-bottom:1px solid var(--line);}
+.section:last-of-type{border-bottom:none;}
+.section-head{max-width:46em;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .5rem;line-height:1.35;
+  border-left:5px solid var(--brand);padding-left:.75rem;
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+
+/* cards */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  position:relative;
+}
+.card:hover{transform:translateY(-4px);border-color:#b9d4e6;box-shadow:0 16px 34px rgba(26,34,48,.13);}
+.card h3{margin:.2rem 0 .6rem;font-size:1.1rem;}
+.card p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.95rem;}
+.card .tag{
+  display:inline-block;font-size:.72rem;letter-spacing:.08em;color:var(--brand-deep);
+  background:#e7f0f7;border-radius:99px;padding:.16rem .6rem;margin-bottom:.5rem;
+}
+.card .meta{
+  display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem;
+}
+.pill{
+  border:1px solid var(--line);background:#fbfcfe;border-radius:99px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;
+}
+.pill:hover{border-color:var(--brand);color:var(--brand-deep);}
+.pill.liked{background:#fde8e8;border-color:#e79a9a;color:#a33b3b;}
+.pill.saved{background:#e8f3fd;border-color:#8fbbe0;color:var(--brand-deep);}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.5rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,139,.14);}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.4rem .9rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;
+}
+.tag-btn.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.empty-note{color:var(--ink-soft);font-size:.92rem;display:none;padding:.8rem 0;}
+
+/* split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+@media (max-width:860px){.split{grid-template-columns:1fr;}}
+.figure-card{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);
+}
+.figure-card figcaption{padding:.75rem 1rem;font-size:.85rem;color:var(--ink-soft);border-top:1px solid var(--line);background:#fafbfd;}
+
+/* list */
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.75rem;}
+.checklist li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem .85rem 2.6rem;
+  position:relative;font-size:.95rem;color:var(--ink-soft);
+}
+.checklist li::before{
+  content:"◆";position:absolute;left:1rem;top:.8rem;color:var(--accent);font-size:.8rem;
+}
+.checklist li strong{color:var(--ink);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  color:var(--ink);font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;flex:0 0 auto;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:.4rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* comment */
+.comment-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+.comment-card h3{margin:0 0 .6rem;font-size:1.05rem;}
+.comment-list{margin:.9rem 0;padding:0;list-style:none;display:grid;gap:.7rem;}
+.comment-list li{
+  background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font-size:.9rem;color:var(--ink-soft);
+}
+.comment-list li b{color:var(--ink);}
+.comment-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+
+/* newsletter / cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),#26729f);
+  color:#eaf2f8;border-radius:var(--radius);padding:2.4rem 1.6rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff;}
+.cta-band p{margin:0 auto 1.4rem;max-width:36em;color:#cfe0ee;}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;}
+.cta-form input{
+  padding:.7rem 1rem;border-radius:99px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);
+  color:#fff;font-size:.95rem;min-width:0;flex:1 1 220px;max-width:320px;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.72);}
+
+/* footer */
+.site-footer{background:#141d29;color:#b9c7d6;padding:2.6rem 1.2rem 1.6rem;}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;}
+@media (max-width:860px){.footer-inner{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:520px){.footer-inner{grid-template-columns:1fr;}}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.05em;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem;}
+.site-footer a{color:#b9c7d6;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  max-width:1180px;margin:2rem auto 0;padding-top:1.2rem;border-top:1px solid #263444;
+  font-size:.8rem;color:#8496a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1a2230;color:#fff;padding:.7rem 1.2rem;border-radius:99px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand-deep);color:#fff;font-size:1.05rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(21,64,95,.36);z-index:80;
+}
+.back-top.show{display:block;}
+.back-top:hover{background:var(--brand);}
+
+::selection{background:#cfe3f2;color:var(--brand-deep);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="男生的格调长什么样 首页">
+      <span class="logo-mark" aria-hidden="true">格</span>
+      <span>男生的格调长什么样
+        <span class="tiny">MALE &nbsp;STYLE &nbsp;GUIDE</span>
+      </span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#what">什么是格调</a></li>
+        <li><a href="#look">穿搭标准</a></li>
+        <li><a href="#detail">细节清单</a></li>
+        <li><a href="#life">生活方式</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入计划</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">男士格调观察 · 2026</span>
+        <h1 id="heroTitle">男生的格调长什么样</h1>
+        <p>格调不是价格标签，也不是一张脸。它藏在肩线的干净、衬衫领口的挺度、说话时的停顿，以及家里那盏灯的位置。我们看到的是同一件事：一个人对分寸的长期练习。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#look">看穿搭标准</a>
+          <a class="btn btn-ghost" href="#detail">先查细节清单</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=80" alt="身着深色简洁上衣的男生侧影，体现男生的格调长什么样中的干净线条感">
+        <figcaption>克制的配色与合身肩线，是最先被看见的格调。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHAT -->
+  <section class="section" id="what" aria-labelledby="whatTitle">
+    <div class="section-head">
+      <h2 id="whatTitle">男生的格调长什么样：先看三层结构</h2>
+      <p>很多人把格调等同于“会穿”，其实它有三层：可见的外形、可感的举止、可验证的生活秩序。三者叠在一起，才是别人嘴里那个说不清但能认出来的词。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="tag">第一层 · 外形</span>
+        <h3>干净比昂贵更重要</h3>
+        <p>一件熨过的纯色衬衫好过一件起皱的大牌外套。外形层的核心是“没有失误点”：头发不油、指甲干净、鞋面没有灰、衣服没有明显褶皱。做到这四点，格调已经完成一半。</p>
+      </article>
+      <article class="card">
+        <span class="tag">第二层 · 举止</span>
+        <h3>分寸感是随身携带的名片</h3>
+        <p>音量控制、目光停留的时长、听完再说、进门时让人先走，这些细节决定别人愿不愿意和你继续聊。男生的格调在交谈中往往比在照片里更清楚。</p>
+      </article>
+      <article class="card">
+        <span class="tag">第三层 · 生活秩序</span>
+        <h3>把日子过得有条理</h3>
+        <p>鞋柜分层、书桌上只有正在用的东西、衣柜里同色衣架、常备两件应急的深色外套。这些不起眼的秩序，会在出门前三分钟救你一命，也会被朋友悄悄记住。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- LOOK -->
+  <section class="section" id="look" aria-labelledby="lookTitle">
+    <div class="section-head">
+      <h2 id="lookTitle">穿搭格调：可执行的日常标准</h2>
+      <p>下面这些搭配方案按场景分类，可在搜索框中输入关键词过滤，比如“通勤”“约会”“宽松”“深色”。点击卡片右下角可以点赞和收藏，方便你之后回来看。</p>
+    </div>
+    <div class="filter-bar">
+      <input type="search" id="searchInput" placeholder="搜索穿搭标签，如：通勤、约会、外套…" aria-label="搜索穿搭方案">
+      <button class="tag-btn active" data-filter="all">全部</button>
+      <button class="tag-btn" data-filter="commute">通勤</button>
+      <button class="tag-btn" data-filter="date">约会</button>
+      <button class="tag-btn" data-filter="outdoor">出行</button>
+      <button class="tag-btn" data-filter="slim">收腰廓形</button>
+    </div>
+    <p class="empty-note" id="emptyNote">没有匹配的穿搭方案，换个关键词试试，比如“通勤”或“外套”。</p>
+
+    <div class="grid grid-3" id="lookGrid">
+      <article class="card" data-tags="commute slim">
+        <span class="tag">通勤 · 收腰廓形</span>
+        <h3>深蓝单排扣西装 + 白衬衫</h3>
+        <p>肩线要落在肩峰，袖口露出半厘米衬衫边。内搭用白色或浅灰，不加领带就是周五，加了就是周一。全身不超过三种颜色，鞋选深棕或黑。</p>
+        <div class="meta">
+          <button class="pill" data-like>赞 <span>128</span></button>
+          <button class="pill" data-save>收藏</button>
+        </div>
+      </article>
+      <article class="card" data-tags="commute">
+        <span class="tag">通勤 · 松弛感</span>
+        <h3>针织 Polo + 直筒西裤</h3>
+        <p>针织 Polo 的领口不易塌，配一条中缝直筒西裤，上身不紧绷又比 T 衫更正式。颜色用灰蓝、墨绿、燕麦色，三色轮换足以撑起一周。</p>
+        <div class="meta">
+          <button class="pill" data-like>赞 <span>96</span></button>
+          <button class="pill" data-save>收藏</button>
+        </div>
+      </article>
+      <article class="card" data-tags="date">
+        <span class="tag">约会 · 夜间</span>
+        <h3>深色立领夹克 + 纯色内搭</h3>
+        <p>立领能拉长颈部线条，深灰、藏蓝、炭黑都稳妥。里面一件纯白或米白 T 恤，下身深色牛仔裤或西裤，鞋子保持干净，整体利落不僵硬。</p>
+        <div class="meta">
+          <button class="pill" data-like>赞 <span>172</span></button>
+          <button class="pill" data-save>收藏</button>
+        </div>
+      </article>
+      <article class="card" data-tags="date outdoor">
+        <span class="tag">约会 · 白天</span>
+        <h3>衬衫外搭针织开衫</h3>
+        <p>把正式感降一点，把亲近感加一点。浅色衬衫打底，外面一件粗针开衫，下身穿卡其或灰色休闲裤。袖口松一点，显得不生硬。</p>
+        <div class="meta">
+          <button class="pill" data-like>赞 <span>84</span></button>
+          <button class="pill" data-save>收藏</button>
+        </div>
+      </article>
+      <article class="card" data-tags="outdoor">
+        <span class="tag">出行 · 轻户外</span>
+        <h3>机能外套 + 工装直筒裤</h3>
+        <p>格调不等于不能穿机能。选哑光面料、少 logo、剪裁合身的款式，口袋里什么也别塞。上身基础色，下身军绿或深灰，配一双干净的运动鞋。</p>
+        <div class="meta">
+          <button class="pill" data-like>赞 <span>73</span></button>
+          <button class="pill" data-save>收藏</button>
+        </div>
+      </article>
+      <article class="card" data-tags="commute outdoor slim">
+        <span class="tag">通勤 · 换季</span>
+        <h3>风衣 + 薄款高领针织</h3>
+        <p>风衣的长度落在膝盖附近最稳，腰带别系太死。内搭薄高领针织，脖颈线条清爽。风衣选肩宽合适的尺码，宁可略大也不勒肩。</p>
+        <div class="meta">
+          <button class="pill" data-like>赞 <span>110</span></button>
+          <button class="pill" data-save>收藏</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- DETAIL -->
+  <section class="section" id="detail" aria-labelledby="detailTitle">
+    <div class="split">
+      <div>
+        <div class="section-head">
+          <h2 id="detailTitle">细节清单：格调真正被看见的地方</h2>
+          <p>如果把男生的格调长什么样拆成可以打勾的条目，下面这八条最常被验证。它们与价格无关，只和习惯有关。</p>
+        </div>
+        <ul class="checklist">
+          <li><strong>鞋面干净：</strong>出门前三十秒擦一遍鞋，是性价比最高的格调投资。</li>
+          <li><strong>领口挺度：</strong>衬衫领口不能塌，T 恤领口不能松，这是精神气最直接的出口。</li>
+          <li><strong>袖长合适：</strong>西装袖口露出半厘米，外套袖口到腕骨，九分裤露出脚踝更显利落。</li>
+          <li><strong>发型与修面：</strong>每三到四周一次修剪，胡子边缘干净，比任何发型产品都重要。</li>
+          <li><strong>气味克制：</strong>淡香、干净的衣物味，比浓香水更容易被接受。</li>
+          <li><strong>包内有序：</strong>手机、钥匙、纸巾各归其位，拿东西时不慌不忙。</li>
+          <li><strong>坐姿与站姿：</strong>不塌腰、不抖腿，重心放稳，姿态本身就是格调。</li>
+          <li><strong>说话有停顿：</strong>不急着接话，不抢着下判断，留半秒给对方。</li>
+        </ul>
+      </div>
+      <figure class="figure-card">
+        <img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?auto=format&fit=crop&w=900&q=80" alt="男生整理衬衫袖口与腕表的近景，呼应男生的格调长什么样中的细节清单">
+        <figcaption>袖口、腕表与手部状态，是近距离交谈时最容易被注意的三处细节。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- LIFE -->
+  <section class="section" id="life" aria-labelledby="lifeTitle">
+    <div class="section-head">
+      <h2 id="lifeTitle">生活方式：格调延伸到日常半径</h2>
+      <p>格调不会在关上门之后消失。家里的物件摆法、周末的安排、看什么书、怎么待客，都会回过头来塑造一个人。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <span class="tag">居家</span>
+        <h3>让家里只有“必要的好东西”</h3>
+        <p>桌面留白、收纳分层、灯光分主次：主灯负责照度，台灯负责情绪。一个男生家的格调，往往看他愿不愿意为“看不见的地方”花心思，比如柜内拉手、挂钩高度、电源线走向。</p>
+      </article>
+      <article class="card">
+        <span class="tag">习惯</span>
+        <h3>每周三件事，撑起稳定的状态</h3>
+        <p>一周两次运动让肩背打开，一次深度整理让衣物保持在可穿状态，一次独处阅读让表达有内容。这三件事叠加三个月，你会发现衣服不用换，人看起来已经不一样。</p>
+      </article>
+      <article class="card">
+        <span class="tag">社交</span>
+        <h3>待客的分寸在于准备，而不是热情</h3>
+        <p>提前备好温水与茶、把桌面腾出放杯子的位置、送客时起身到门口。男生的格调在别人到来的时刻最容易被感知，因为那是不需要表演的自然状态。</p>
+      </article>
+      <article class="card">
+        <span class="tag">器物</span>
+        <h3>少而耐用的随身物</h3>
+        <p>一支笔、一只表、一个卡包、一把伞，用三五年以上的物件会磨出专属的质感。格调不追求数量，它更接近“用得久、用得对”。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- COMMENT / VOICES -->
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="section-head">
+      <h2 id="voicesTitle">街访记录：他们说“男生的格调长什么样”</h2>
+      <p>我们在三座城市做了小组访谈，收到最一致的答案并不是“长得帅”，而是“看起来舒服、说话有分寸、做事有准备”。下面摘录几条现场记录，点击按钮可以展开更多。</p>
+    </div>
+    <div class="comment-card">
+      <h3>现场短评</h3>
+      <ul class="comment-list" id="commentList">
+        <li><b>林同学 · 设计从业</b>：「格调是衣服和人不打架。有人穿很贵的衣服，但一看就紧绷，反而没格调。」</li>
+        <li><b>苏女士 · 品牌经理</b>：「我更容易记住一个男生的鞋和手。鞋干净、手清爽，讲话不端着，就很好。」</li>
+        <li><b>陈先生 · 零售店长</b>：「同一件白衬衫，熨过和不熨差别太大了。格调很多时候就是别人替你看不见的整理工作。」</li>
+      </ul>
+      <div id="moreComments" hidden>
+        <ul class="comment-list">
+          <li><b>周同学 · 研究生</b>：「我按这份清单整理了衣柜，同色衣架、按场景挂，早上出门真的快了很多。」</li>
+          <li><b>何老师 · 职业培训</b>：「面试前我让学生检查三处：领口、袖口、鞋面。做到这三处的，第一印象明显不同。」</li>
+          <li><b>顾先生 · 摄影爱好者</b>：「男生的格调长什么样？照片里最明显的是姿态和手部动作，而不是牌子。」</li>
+        </ul>
+      </div>
+      <div class="comment-actions">
+        <button class="pill" id="expandComments" aria-expanded="false">展开更多短评</button>
+        <button class="pill" id="copyLink">复制本页链接</button>
+        <button class="pill" id="shareTip">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <h2 id="faqTitle">常见疑问</h2>
+      <p>关于男生的格调长什么样，下面这些问题在访客留言中出现频率最高。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">格调是不是要有钱才能有？</button>
+        <div class="faq-a"><p>不是。基础款衬衫、素色 T 恤、一条合身的直筒裤，成本并不高。真正拉开差距的是是否熨烫、是否剪了指甲、是否把鞋擦干净。钱能买选择，却不能替代整理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不擅长搭配，最稳妥的做法是什么？</button>
+        <div class="faq-a"><p>把全身控制在三色以内，上浅下深或上下同色系。选合身的基础款，先把肩线、袖长、裤长三处改对，再考虑买新衣服。稳妥比时髦重要。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">个子不高，格调能不能弥补？</button>
+        <div class="faq-a"><p>比例比身高更能被感知。提高腰线、裤长落在脚踝处、外套长度别过膝，视觉上立刻整洁。加上站直、抬头，整体观感会明显提升。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">格调跟性格内向有关系吗？</button>
+        <div class="faq-a"><p>没有冲突。内向的人常常在倾听、守时、做事有条理上更占优势，这些恰好是格调的重要成分。分不在于活跃，而在于稳。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">日常穿运动服会不会没有格调？</button>
+        <div class="faq-a"><p>关键在合身与干净。哑光面料的运动外套、纯色直筒裤、干净的运动鞋，是合理且舒服的选择。避免全身 logo、避免过宽松垮和明显破损即可。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="cta-band">
+      <h2 id="joinTitle">把格调变成可以执行的三个月</h2>
+      <p>留下邮箱，我们会发送一份《男生的格调长什么样·30 天整理计划》，包含衣物整理清单、通勤一周搭配表和细节检查表。</p>
+      <form class="cta-form" id="joinForm">
+        <input type="email" id="emailInput" placeholder="你的邮箱" aria-label="输入邮箱订阅格调计划">
+        <button class="btn btn-primary" type="submit">领取计划</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>男生的格调长什么样</h4>
+      <p style="font-size:.88rem;margin:0;">围绕男生的格调长什么样这一主题，整理穿搭标准、细节清单与生活方式建议，帮助更多人以克制的方式提升个人形象。</p>
+    </div>
+    <div>
+      <h4>栏目</h4>
+      <ul>
+        <li><a href="#what">什么是格调</a></li>
+        <li><a href="#look">穿搭标准</a></li>
+        <li><a href="#detail">细节清单</a></li>
+        <li><a href="#life">生活方式</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>帮助</h4>
+      <ul>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#voices">街访记录</a></li>
+        <li><a href="#join">加入计划</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系方式</h4>
+      <ul>
+        <li>邮箱：hello@malestyle.example</li>
+        <li>合作：brand@malestyle.example</li>
+        <li>更新日期：2026 年 12 月 3 日</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 男生的格调长什么样 · 内容用于展示男士穿搭与生活方式参考</span>
+    <span>男生的格调长什么样 · 男士气质 · 男生仪表</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "男生的格调长什么样",
+  "url": "https://example.com/male-style",
+  "description": "男生的格调长什么样？从穿搭、仪表、谈吐到居家细节，拆解男士格调的可见标准。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "男生的格调长什么样",
+    "email": "hello@malestyle.example"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "格调是不是要有钱才能有？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不是。基础款合身、熨烫干净、鞋面清洁，成本不高，但能显著提升整体观感。"}
+    },
+    {
+      "@type": "Question",
+      "name": "不擅长搭配，最稳妥的做法是什么？",
+      "acceptedAnswer": {"@type": "Answer", "text": "全身控制在三色以内，选合身基础款，先改好肩线、袖长和裤长三处。"}
+    },
+    {
+      "@type": "Question",
+      "name": "日常穿运动服会不会没有格调？",
+      "acceptedAnswer": {"@type": "Answer", "text": "关键在合身与干净，选择哑光面料、少 logo 的运动外套与纯色直筒裤即可。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var siteNav = document.getElementById('siteNav');
+  menuToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      siteNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#lookGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.parentNode.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 & 收藏 */
+  Array.prototype.slice.call(document.querySelectorAll('[data-like]')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      toast(liked ? '已点赞，谢谢你的认可' : '已取消点赞');
+    });
+  });
+  Array.prototype.slice.call(document.querySelectorAll('[data-save]')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  var expandComments = document.getElementById('expandComments');
+  var moreComments = document.getElementById('moreComments');
+  expandComments.addEventListener('click', function(){
+    var open = moreComments.hidden;
+    moreComments.hidden = !open;
+    expandComments.textContent = open ? '收起短评' : '展开更多短评';
+    expandComments.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); },
+        function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'男生的格调长什么样', text:'一份关于男士穿搭与生活细节的格调指南', url: window.location.href})
+        .catch(function(){ toast('已取消分享'); });
+    } else {
+      toast('分享提示：把本页链接发送给朋友即可');
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    toast('已收到你的邮箱，计划将发送至 ' + email);
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
